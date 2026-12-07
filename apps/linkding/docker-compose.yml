@@ -3,7 +3,7 @@ x-runtipi:
 
 services:
   linkding:
-    image: sissbruecker/linkding:1.45.0
+    image: sissbruecker/linkding:1.47.0
     container_name: linkding
     x-runtipi:
       is_main: true
